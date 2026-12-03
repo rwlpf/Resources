@@ -7,3 +7,7 @@ Other samples:
 
 
 https://github.com/gdeckler
+
+https://github.com/microsoft/FabricCAT
+
+https://github.com/microsoft/fabric-toolbox
