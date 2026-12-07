@@ -4,22 +4,22 @@ https://github.com/tomatminceddata/FabricMonitoring
 
 ---
 
-Using a notebook to get a list of settings this will allow versioning and tracking of changes
+Using a notebook to get a list of settings will allow versioning and tracking of changes
 
 https://heidihasting.com/2025/07/12/fabric-tenant-admin-settings/
 
 ---
-Nice power bi report
+Nice Power BI report
 https://www.loryanstrant.com/2025/02/03/power-bi-fabric-tenant-settings-reporter/
 
 ---
 
-Good advice when considering what values and how to configure fabric tenant settings
+Good advice when considering what values and how to configure Fabric tenant settings
 
 https://davidalzamendi.com/microsoft-fabric-admin-settings-1/
 
 ---
-Extracting Fabric tenant setting using an API
+Extracting Fabric tenant settings using an API
 
 https://data-marc.com/2023/08/21/unveiling-tenant-configuration-in-fabric-empowering-user-exploration/
 
@@ -40,7 +40,7 @@ https://github.com/psistla/msft-fabric/blob/main/fabric_pbi_tenant_admin_best_pr
 
 https://powerbiconsulting.com/blog/power-bi-governance-framework-implementation
 Fabric Capacity Manager
-Creates a single page web app with details on the workspaces
+Creates a single-page web app with details on the workspaces
 https://github.com/Andreas-bersgtedt/FabricCapacityManager/tree/main
 
 ---
