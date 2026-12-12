@@ -25,9 +25,9 @@ Some good pratical applications of Gestalt pricncipals as applies to data Viz
  [https://www.webfx.com/blog/web-design/data-visualization-gestalt-laws/](https://www.webfx.com/blog/web-design/data-visualization-gestalt-laws/)
 
 ---
-[](https://github.com/rwlpf/Resources/blob/master/Visualization/visualization.md#httpsxvizcomblogspie-charts-good-bad-or-uglycan-pie-charts-be-a-good-idea)[https://xviz.com/blogs/pie-charts-good-bad-or-ugly/](https://xviz.com/blogs/pie-charts-good-bad-or-ugly/)  Can Pie charts be a good idea?
+[](https://github.com/rwlpf/Resources/blob/master/Visualization%20%26%20Design/Visualization/visualization.md#httpsxvizcomblogspie-charts-good-bad-or-uglycan-pie-charts-be-a-good-idea)[https://xviz.com/blogs/pie-charts-good-bad-or-ugly/](https://xviz.com/blogs/pie-charts-good-bad-or-ugly/)  Can Pie charts be a good idea?
 
- [](https://github.com/rwlpf/Resources/blob/master/Visualization/visualization.md#to-pie-or-not-to-pie-that-is-questionhttpswwwstorytellingwithdatacomblog201503the-great-pie-debate)To pie or not to pie that is question  [https://www.storytellingwithdata.com/blog/2015/03/the-great-pie-debate](https://www.storytellingwithdata.com/blog/2015/03/the-great-pie-debate)
+ [](https://github.com/rwlpf/Resources/blob/master/Visualization%20%26%20Design/Visualization/visualization.md#to-pie-or-not-to-pie-that-is-questionhttpswwwstorytellingwithdatacomblog201503the-great-pie-debate)To pie or not to pie that is question  [https://www.storytellingwithdata.com/blog/2015/03/the-great-pie-debate](https://www.storytellingwithdata.com/blog/2015/03/the-great-pie-debate)
 
 **Bad / awful examples**  
 https://www.reddit.com/r/dataisugly/ </br>
@@ -55,7 +55,7 @@ F-Pattern scaning page  [https://www.youtube.com/watch?v=XU1-Rz2Q7-E&feature=you
 (https://theelearningcoach.com/learning/20-facts-about-working-memory/)  
 working memory lasts about 10-15 seconds
 
- [](https://github.com/rwlpf/Resources/blob/master/Visualization/visualization.md#seeing-how-we-seehttpswwwkenrockwellcomtechhow-we-seehtm)seeing how we see  [https://www.kenrockwell.com/tech/how-we-see.htm](https://www.kenrockwell.com/tech/how-we-see.htm)
+ [](https://github.com/rwlpf/Resources/blob/master/Visualization%20%26%20Design/Visualization/visualization.md#seeing-how-we-seehttpswwwkenrockwellcomtechhow-we-seehtm)seeing how we see  [https://www.kenrockwell.com/tech/how-we-see.htm](https://www.kenrockwell.com/tech/how-we-see.htm)
 
 **Working memory**
 
@@ -75,11 +75,11 @@ working memory lasts about 10-15 seconds
 [https://blog.datawrapper.de/dualaxis/](https://blog.datawrapper.de/dualaxis/)  naughty ways to use dual axis on line chart
 
 ---
-[](https://github.com/rwlpf/Resources/blob/master/Visualization/visualization.md#httpsthisisindexedcomvery-simple-visualizations-yet-also-very-profound)[https://thisisindexed.com/](https://thisisindexed.com/)  Very simple visualizations yet also very profound
+[](https://github.com/rwlpf/Resources/blob/master/Visualization%20%26%20Design/Visualization/visualization.md#httpsthisisindexedcomvery-simple-visualizations-yet-also-very-profound)[https://thisisindexed.com/](https://thisisindexed.com/)  Very simple visualizations yet also very profound
 
 [https://www.slideshare.net/vis4/making-data-visualizations-a-survival-guide](https://www.slideshare.net/vis4/making-data-visualizations-a-survival-guide)
 
-[](https://github.com/rwlpf/Resources/blob/master/Visualization/visualization.md#httpsthenounprojectcomicons-for-visualations---free-and-paid-for)[https://thenounproject.com/](https://thenounproject.com/)  
+[](https://github.com/rwlpf/Resources/blob/master/Visualization%20%26%20Design/Visualization/visualization.md#httpsthenounprojectcomicons-for-visualations---free-and-paid-for)[https://thenounproject.com/](https://thenounproject.com/)  
 Icons for visualisations - Free and paid for
 
 [https://codemag.com/Article/1911101/Best-Practices-for-Data-Visualizations-A-Recipe-for-Success](https://codemag.com/Article/1911101/Best-Practices-for-Data-Visualizations-A-Recipe-for-Success)  Good list of examples of best practice in data visualisation
