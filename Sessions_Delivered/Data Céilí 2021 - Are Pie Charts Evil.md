@@ -10,6 +10,8 @@ https://www.smithsonianmag.com/science-nature/do-our-brains-find-certain-shapes-
 https://www.sciencedaily.com/releases/2013/12/131219102759.htm</br>
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4024389/</br>
 https://pubmed.ncbi.nlm.nih.gov/16913943/</br>
+
+
 Why do we prefer curves over straight edges?</br>
 https://www.utoronto.ca/news/why-do-we-prefer-curves-over-straight-edges-researchers-probe-brain-clues</br>
 
@@ -39,11 +41,13 @@ https://twitter.com/MaxCRoser/status/857389434756505600?ref_src=twsrc%5Etfw%7Ctw
 
 Against Pie Charts
 
+https://www.statsclass.org/dsci310/Notes/Cleveland_McGill_EPT.pdf</br>
 https://www.storytellingwithdata.com/blog/2011/07/death-to-pie-charts </br>
 https://www.perceptualedge.com/articles/visual_business_intelligence/save_the_pies_for_dessert.pdf </br>
 https://www.addtwodigital.com/add-two-blog/2021/3/1/rule-1 </br>
 https://www.darkhorseanalytics.com/blog/salvaging-the-pie </br>
 https://www.edwardtufte.com/notebook/pie-charts/ </br>
+https://scc.ms.unimelb.edu.au/resources/data-visualisation-and-summary/no_pie-charts</br>
 
 ------
 In defense of Pie Charts
