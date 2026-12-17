@@ -1,7 +1,8 @@
 
-**Data_Ceili_2021 - Are pie charts evil?**
+**Are pie charts evil?**
 -----
 
+Presentation here - https://github.com/rwlpf/Resources/blob/master/Sessions_Delivered/5min_Are_Pie_Charts_Evil_Data_%202026.pptx
 
 Links to studies on why humans like circles</br>
 https://www.sciencefocus.com/science/why-do-we-find-circles-so-beautiful/</br>
